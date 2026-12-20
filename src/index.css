@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-milk: #f6f3ec;
+  --color-sapphire: #0e2356;
+  --color-gold: #f5b700;
+  --color-crimson: #d90429;
+
+  --font-heading: 'Nunito', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html,
+body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE та старий Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, новий Edge */
+}
+
+body {
+  background-color: var(--color-milk);
+  color: var(--color-sapphire);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+.gallery-pagination .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: #ffffff;
+  opacity: 0.7;
+  margin: 0 !important;
+  cursor: pointer;
+}
+
+.gallery-pagination .swiper-pagination-bullet-active {
+  background-color: var(--color-gold);
+  opacity: 1;
+}
