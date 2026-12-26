@@ -13,9 +13,9 @@ export default function App() {
   const handleOpenOrder = () => setIsOrderOpen(true)
   const handleCloseOrder = () => setIsOrderOpen(false)
 
-  const handleOrder = () => {
-    console.log('Відкрити форму замовлення')
-  }
+  // const handleOrder = () => {
+  //   console.log('Відкрити форму замовлення')
+  // }
 
   const handleVideo = () => {
     console.log('Відкрити відео')
@@ -24,7 +24,7 @@ export default function App() {
   return (
     <main>
       <Hero onOrderClick={handleOpenOrder} onVideoClick={handleVideo} />
-      <StarSection onOrderClick={handleOrder} />
+      <StarSection onOrderClick={handleOpenOrder} />
       <GallerySection />
       <DeliverySection />
       <AboutFooterSection />
